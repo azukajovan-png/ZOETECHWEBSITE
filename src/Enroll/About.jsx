@@ -82,7 +82,6 @@ const About = () => {
               overflow="hidden"
               role="group"
               _hover={{ boxShadow: "xl", transform: "translateY(-6px)" }}
-              transition="all 0.3s ease"
             >
               {/* GREEN TOP STRIP */}
               <Box
